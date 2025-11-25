@@ -1,7 +1,7 @@
 import 'dotenv/config';
-import { initModels } from './src/models/index.js';
-import { fetchNews } from './src/services/newsService.js';
-import sequelize from './src/config/database.js';
+import { initModels } from '../src/models/index.js';
+import { fetchNews } from '../src/services/newsService.js';
+import sequelize from '../src/config/database.js';
 
 const seed = async () => {
     console.log('Initializing DB...');
